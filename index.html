@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Richard Sales — Automação de Processos, Integrações e IA Aplicada</title>
+  <meta name="description" content="Desenvolvo automações com n8n, agentes de IA e integrações de API que eliminam o operacional repetitivo. Fale comigo no WhatsApp." />
+  <meta property="og:title" content="Richard Sales — Automação de Processos, Integrações e IA Aplicada" />
+  <meta property="og:description" content="Desenvolvo automações com n8n, agentes de IA e integrações de API que eliminam o operacional repetitivo." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Indicador lateral de seções -->
+  <nav class="section-nav" aria-label="Navegação por seções">
+    <button class="section-nav__dot active" data-target="hero" aria-label="Ir para Hero"></button>
+    <button class="section-nav__dot" data-target="problema" aria-label="Ir para Problema"></button>
+    <button class="section-nav__dot" data-target="solucao" aria-label="Ir para Solução"></button>
+    <button class="section-nav__dot" data-target="servicos" aria-label="Ir para Serviços"></button>
+    <button class="section-nav__dot" data-target="como-funciona" aria-label="Ir para Como Funciona"></button>
+    <button class="section-nav__dot" data-target="prova-social" aria-label="Ir para Credenciais"></button>
+    <button class="section-nav__dot" data-target="faq" aria-label="Ir para FAQ"></button>
+    <button class="section-nav__dot" data-target="cta-final" aria-label="Ir para Contato"></button>
+  </nav>
+
+  <main class="scroll-container">
+
+    <!-- ============================================================
+         SEÇÃO 1 — HERO
+    ============================================================ -->
+    <section class="snap-section" id="hero" aria-label="Hero">
+      <!-- Imagem de fundo: workflow de automação -->
+      <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1600&auto=format&fit=crop&q=80')"></div>
+      <div class="section-overlay"></div>
+
+      <!-- Grid de pontos decorativo -->
+      <div class="hero-grid" aria-hidden="true"></div>
+      <!-- Blob de luz -->
+      <div class="hero-blob" aria-hidden="true"></div>
+
+      <div class="section-inner">
+        <div class="hero-content">
+          <div class="anim-fade-up" style="--delay:0ms">
+            <span class="badge">n8n · PostgreSQL · OpenAI · Supabase · WhatsApp API</span>
+          </div>
+
+          <h1 class="hero-headline anim-fade-up" style="--delay:120ms">
+            Quanto do seu tempo vai embora em tarefas que uma automação resolveria em segundos?
+          </h1>
+
+          <p class="hero-sub anim-fade-up" style="--delay:240ms">
+            Desenvolvo automações com n8n, agentes de IA e integrações de API que eliminam o operacional repetitivo — para você focar no que realmente faz a empresa crescer.
+          </p>
+
+          <div class="anim-fade-up" style="--delay:360ms">
+            <a
+              href="https://wa.me/5500000000000?text=Ol%C3%A1%20Richard%2C%20quero%20automatizar%20meu%20processo"
+              class="btn btn--primary btn--lg"
+              target="_blank" rel="noopener noreferrer"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.558 4.121 1.533 5.849L.057 23.5l5.803-1.52A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.893a9.877 9.877 0 0 1-5.031-1.378l-.36-.214-3.44.902.919-3.354-.235-.373A9.866 9.866 0 0 1 2.107 12C2.107 6.538 6.538 2.107 12 2.107c5.461 0 9.893 4.43 9.893 9.893S17.461 21.893 12 21.893z"/></svg>
+              Quero automatizar meu processo
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-hint anim-fade-up" style="--delay:600ms" aria-hidden="true">
+        <span>role para baixo</span>
+        <div class="scroll-hint__arrow"></div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 2 — PROBLEMA
+    ============================================================ -->
+    <section class="snap-section snap-section--split" id="problema" aria-label="Problema">
+      <!-- Lado esquerdo: imagem -->
+      <div class="split-img" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=900&auto=format&fit=crop&q=80"
+          alt=""
+          loading="lazy"
+          width="900" height="1200"
+        />
+        <div class="split-img__overlay"></div>
+        <div class="split-img__label">
+          <span>O problema</span>
+        </div>
+      </div>
+
+      <!-- Lado direito: copy -->
+      <div class="split-content">
+        <p class="section-label slide-in-right" style="--delay:0ms">O problema</p>
+        <h2 class="section-title slide-in-right" style="--delay:80ms">
+          Você não tem problema de esforço.<br>Tem problema de processo.
+        </h2>
+
+        <ul class="problema-list">
+          <li class="problema-item slide-in-right" style="--delay:160ms">
+            <span class="problema-icon" aria-hidden="true">⏳</span>
+            <p>Sua equipe perde horas copiando dados entre sistemas que deveriam se conversar</p>
+          </li>
+          <li class="problema-item slide-in-right" style="--delay:240ms">
+            <span class="problema-icon" aria-hidden="true">💬</span>
+            <p>Clientes ficam sem resposta porque o atendimento depende de alguém estar online</p>
+          </li>
+          <li class="problema-item slide-in-right" style="--delay:320ms">
+            <span class="problema-icon" aria-hidden="true">📊</span>
+            <p>Relatórios que demoram meio dia poderiam estar prontos em 2 minutos</p>
+          </li>
+          <li class="problema-item slide-in-right" style="--delay:400ms">
+            <span class="problema-icon" aria-hidden="true">🔗</span>
+            <p>Cada integração nova vira um projeto de semanas, não de dias</p>
+          </li>
+          <li class="problema-item slide-in-right" style="--delay:480ms">
+            <span class="problema-icon" aria-hidden="true">📈</span>
+            <p>E enquanto isso, a concorrência automatiza — e entrega mais com menos</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 3 — SOLUÇÃO
+    ============================================================ -->
+    <section class="snap-section snap-section--centered" id="solucao" aria-label="Solução">
+      <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&auto=format&fit=crop&q=80')"></div>
+      <div class="section-overlay section-overlay--heavy"></div>
+
+      <div class="section-inner">
+        <div class="solucao-content">
+          <p class="section-label anim-fade-up" style="--delay:0ms">A solução</p>
+          <h2 class="section-title section-title--large anim-fade-up" style="--delay:100ms">
+            Automação não é tecnologia.<br>É estratégia operacional.
+          </h2>
+          <div class="solucao-body anim-fade-up" style="--delay:200ms">
+            <p>
+              Construo sistemas que conectam suas plataformas, automatizam seus fluxos e colocam IA para trabalhar dentro dos seus processos — sem você precisar entender uma linha de código.
+            </p>
+            <p>
+              Usando n8n como motor, integro CRMs, ERPs, WhatsApp, e-mail, planilhas e APIs. E quando o processo exige inteligência, adiciono agentes de IA com RAG e LLMs para tomar decisões em tempo real.
+            </p>
+          </div>
+          <!-- Pills de tecnologia -->
+          <div class="tech-pills anim-fade-up" style="--delay:300ms">
+            <span class="tech-pill">n8n</span>
+            <span class="tech-pill">OpenAI</span>
+            <span class="tech-pill">Gemini</span>
+            <span class="tech-pill">RAG</span>
+            <span class="tech-pill">pgvector</span>
+            <span class="tech-pill">REST APIs</span>
+            <span class="tech-pill">Webhooks</span>
+            <span class="tech-pill">Supabase</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 4 — SERVIÇOS
+    ============================================================ -->
+    <section class="snap-section snap-section--dark" id="servicos" aria-label="Serviços">
+      <div class="section-inner section-inner--full">
+        <div class="servicos-header">
+          <p class="section-label anim-fade-up" style="--delay:0ms">Serviços</p>
+          <h2 class="section-title anim-fade-up" style="--delay:80ms">O que eu desenvolvo</h2>
+        </div>
+
+        <div class="servicos-grid">
+
+          <article class="service-card slide-in-up" style="--delay:0ms">
+            <div class="service-card__img">
+              <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop&q=80"
+                alt="Dashboard com dados automatizados"
+                loading="lazy" width="600" height="400"
+              />
+            </div>
+            <div class="service-card__body">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <h3>Automações com n8n</h3>
+              <p>Fluxos completos que eliminam trabalho manual: sincronização de dados, notificações automáticas, relatórios programados e pipelines de operação 24/7.</p>
+            </div>
+          </article>
+
+          <article class="service-card slide-in-up" style="--delay:100ms">
+            <div class="service-card__img">
+              <img
+                src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&auto=format&fit=crop&q=80"
+                alt="Interface de agente de inteligência artificial"
+                loading="lazy" width="600" height="400"
+              />
+            </div>
+            <div class="service-card__body">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+              </div>
+              <h3>Agentes de IA Aplicada</h3>
+              <p>Agentes inteligentes com RAG, embeddings e LLMs (OpenAI, Gemini) que respondem perguntas, processam documentos e tomam decisões com base nos seus dados.</p>
+            </div>
+          </article>
+
+          <article class="service-card slide-in-up" style="--delay:200ms">
+            <div class="service-card__img">
+              <img
+                src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&auto=format&fit=crop&q=80"
+                alt="Rede de integrações e APIs conectadas"
+                loading="lazy" width="600" height="400"
+              />
+            </div>
+            <div class="service-card__body">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+              </div>
+              <h3>Integrações de API</h3>
+              <p>Conexão entre qualquer par de plataformas via REST API, Webhooks e JSON — Shopee, Mercado Livre, WhatsApp Business, CRMs, ERPs e sistemas internos.</p>
+            </div>
+          </article>
+
+          <article class="service-card slide-in-up" style="--delay:300ms">
+            <div class="service-card__img">
+              <img
+                src="https://images.unsplash.com/photo-1611746872915-64382b5c76da?w=600&auto=format&fit=crop&q=80"
+                alt="Atendimento via WhatsApp automatizado"
+                loading="lazy" width="600" height="400"
+              />
+            </div>
+            <div class="service-card__body">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </div>
+              <h3>Comunicação Automatizada</h3>
+              <p>Atendimento via WhatsApp, e-mail SMTP/IMAP e notificações automáticas integrados ao seu CRM — sem depender de alguém estar online para responder.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 5 — COMO FUNCIONA
+    ============================================================ -->
+    <section class="snap-section snap-section--split snap-section--split-reverse" id="como-funciona" aria-label="Como funciona">
+      <!-- Lado direito: imagem -->
+      <div class="split-img" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=900&auto=format&fit=crop&q=80"
+          alt=""
+          loading="lazy"
+          width="900" height="1200"
+        />
+        <div class="split-img__overlay"></div>
+        <div class="split-img__label">
+          <span>Processo</span>
+        </div>
+      </div>
+
+      <!-- Lado esquerdo: steps -->
+      <div class="split-content">
+        <p class="section-label slide-in-left" style="--delay:0ms">Processo</p>
+        <h2 class="section-title slide-in-left" style="--delay:80ms">Como funciona</h2>
+
+        <ol class="steps-list">
+          <li class="step slide-in-left" style="--delay:160ms">
+            <span class="step__num">01</span>
+            <div>
+              <h3 class="step__title">Diagnóstico do Processo</h3>
+              <p class="step__desc">Mapeamos juntos onde está o gargalo — qual tarefa consome mais tempo, qual sistema está isolado, onde a IA pode ser aplicada de forma prática.</p>
+            </div>
+          </li>
+          <li class="step slide-in-left" style="--delay:280ms">
+            <span class="step__num">02</span>
+            <div>
+              <h3 class="step__title">Desenvolvimento da Automação</h3>
+              <p class="step__desc">Construo o fluxo completo, testo em ambiente real e documento tudo. Prazo médio: 5 a 15 dias úteis dependendo da complexidade.</p>
+            </div>
+          </li>
+          <li class="step slide-in-left" style="--delay:400ms">
+            <span class="step__num">03</span>
+            <div>
+              <h3 class="step__title">Deploy e Suporte</h3>
+              <p class="step__desc">Entrego funcionando em produção e acompanho a estabilização. Documentação completa fica com você — não fica preso a mim.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 6 — PROVA SOCIAL / CREDENCIAIS
+    ============================================================ -->
+    <section class="snap-section snap-section--centered snap-section--dark2" id="prova-social" aria-label="Credenciais">
+      <div class="section-inner">
+        <p class="section-label anim-fade-up" style="--delay:0ms">Credenciais</p>
+        <h2 class="section-title anim-fade-up" style="--delay:80ms">Stack comprovada em produção</h2>
+
+        <!-- Stats animados -->
+        <div class="stats-row">
+          <div class="stat-card anim-scale-in" style="--delay:160ms">
+            <div class="stat-card__img">
+              <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=400&auto=format&fit=crop&q=80" alt="" loading="lazy" width="400" height="200" aria-hidden="true"/>
+            </div>
+            <div class="stat-card__body">
+              <div class="stat-card__number"><span class="count-up" data-count="4100">0</span><span class="stat-card__unit">+</span></div>
+              <p class="stat-card__label">Conexões na comunidade de automação e IA</p>
+            </div>
+          </div>
+
+          <div class="stat-card anim-scale-in" style="--delay:260ms">
+            <div class="stat-card__img">
+              <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=400&auto=format&fit=crop&q=80" alt="" loading="lazy" width="400" height="200" aria-hidden="true"/>
+            </div>
+            <div class="stat-card__body">
+              <div class="stat-card__number"><span class="count-up" data-count="12">0</span><span class="stat-card__unit">+</span></div>
+              <p class="stat-card__label">Tecnologias dominadas em produção</p>
+            </div>
+          </div>
+
+          <div class="stat-card anim-scale-in" style="--delay:360ms">
+            <div class="stat-card__img">
+              <img src="https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?w=400&auto=format&fit=crop&q=80" alt="" loading="lazy" width="400" height="200" aria-hidden="true"/>
+            </div>
+            <div class="stat-card__body">
+              <div class="stat-card__number"><span class="count-up" data-count="24">0</span><span class="stat-card__unit">/7</span></div>
+              <p class="stat-card__label">Pipelines rodando de forma autônoma</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Artigo publicado -->
+        <a
+          href="https://www.linkedin.com/pulse/n8n-revolu%C3%A7%C3%A3o-da-automa%C3%A7%C3%A3o-de-processos-e-integra%C3%A7%C3%B5es-richard-sales-s8gvf/"
+          class="article-strip anim-fade-up"
+          style="--delay:460ms"
+          target="_blank" rel="noopener noreferrer"
+        >
+          <div class="article-strip__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          </div>
+          <div>
+            <span class="article-strip__tag">Artigo publicado</span>
+            <p class="article-strip__title">N8N: A Revolução da Automação de Processos e Integrações Inteligentes</p>
+          </div>
+          <span class="article-strip__arrow">→</span>
+        </a>
+
+        <!-- Tech tags -->
+        <div class="tech-tags anim-fade-up" style="--delay:540ms">
+          <span class="tech-tag">n8n</span><span class="tech-tag">PostgreSQL</span>
+          <span class="tech-tag">MySQL</span><span class="tech-tag">Supabase</span>
+          <span class="tech-tag">OpenAI</span><span class="tech-tag">Google Gemini</span>
+          <span class="tech-tag">REST APIs</span><span class="tech-tag">Webhooks</span>
+          <span class="tech-tag">Python</span><span class="tech-tag">pgvector</span>
+          <span class="tech-tag">GitHub</span><span class="tech-tag">WhatsApp API</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 7 — FAQ
+    ============================================================ -->
+    <section class="snap-section snap-section--split" id="faq" aria-label="FAQ">
+      <!-- Lado esquerdo: imagem -->
+      <div class="split-img" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=900&auto=format&fit=crop&q=80"
+          alt=""
+          loading="lazy"
+          width="900" height="1200"
+        />
+        <div class="split-img__overlay"></div>
+        <div class="split-img__label">
+          <span>Dúvidas frequentes</span>
+        </div>
+      </div>
+
+      <!-- Lado direito: FAQ -->
+      <div class="split-content split-content--scroll">
+        <p class="section-label slide-in-right" style="--delay:0ms">FAQ</p>
+        <h2 class="section-title slide-in-right" style="--delay:80ms">Perguntas frequentes</h2>
+
+        <div class="faq slide-in-right" style="--delay:160ms">
+          <div class="faq__item">
+            <button class="faq__trigger" aria-expanded="false" aria-controls="faq-1">
+              <span>Preciso ter servidor para rodar as automações?</span>
+              <svg class="faq__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq__content" id="faq-1" role="region" hidden>
+              <p>Não necessariamente. Dependendo do projeto, usamos soluções em cloud que não exigem infraestrutura própria. Avalio isso no diagnóstico.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__trigger" aria-expanded="false" aria-controls="faq-2">
+              <span>Quanto tempo leva para ter uma automação funcionando?</span>
+              <svg class="faq__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq__content" id="faq-2" role="region" hidden>
+              <p>Projetos simples: 3 a 5 dias. Projetos com IA e múltiplas integrações: 10 a 20 dias úteis. Sempre defino o prazo antes de começar.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__trigger" aria-expanded="false" aria-controls="faq-3">
+              <span>E se a automação parar de funcionar depois?</span>
+              <svg class="faq__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq__content" id="faq-3" role="region" hidden>
+              <p>Incluo suporte pós-entrega para estabilização. Documentação completa do fluxo fica com você — não fica preso a mim.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__trigger" aria-expanded="false" aria-controls="faq-4">
+              <span>Você trabalha com qualquer plataforma?</span>
+              <svg class="faq__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq__content" id="faq-4" role="region" hidden>
+              <p>Se tiver API ou Webhook, consigo integrar. Shopee, Mercado Livre, WhatsApp Business, Google Sheets, ERPs, CRMs — já integrei todos esses.</p>
+            </div>
+          </div>
+
+          <div class="faq__item">
+            <button class="faq__trigger" aria-expanded="false" aria-controls="faq-5">
+              <span>Preciso entender de tecnologia para contratar?</span>
+              <svg class="faq__chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq__content" id="faq-5" role="region" hidden>
+              <p>Não. Você me explica o problema em linguagem de negócio. Eu traduzo para automação. Você vê o resultado funcionando.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 8 — CTA FINAL
+    ============================================================ -->
+    <section class="snap-section snap-section--cta" id="cta-final" aria-label="Contato">
+      <div class="section-bg" style="background-image: url('https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1600&auto=format&fit=crop&q=80')"></div>
+      <div class="section-overlay section-overlay--heavy"></div>
+      <div class="cta-blob" aria-hidden="true"></div>
+
+      <div class="section-inner">
+        <div class="cta-content">
+          <p class="section-label anim-fade-up" style="--delay:0ms">Vamos conversar</p>
+          <h2 class="cta-title anim-fade-up" style="--delay:100ms">
+            Seu processo mais lento está custando mais do que você imagina.
+          </h2>
+          <p class="cta-sub anim-fade-up" style="--delay:200ms">
+            Conversa inicial sem custo. Me conta o problema, avalio se consigo resolver e te digo como.
+          </p>
+          <div class="anim-fade-up" style="--delay:300ms">
+            <a
+              href="https://wa.me/5500000000000?text=Ol%C3%A1%20Richard%2C%20quero%20conversar%20sobre%20automa%C3%A7%C3%A3o"
+              class="btn btn--primary btn--lg"
+              target="_blank" rel="noopener noreferrer"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.558 4.121 1.533 5.849L.057 23.5l5.803-1.52A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.893a9.877 9.877 0 0 1-5.031-1.378l-.36-.214-3.44.902.919-3.354-.235-.373A9.866 9.866 0 0 1 2.107 12C2.107 6.538 6.538 2.107 12 2.107c5.461 0 9.893 4.43 9.893 9.893S17.461 21.893 12 21.893z"/></svg>
+              Falar com Richard no WhatsApp
+            </a>
+          </div>
+          <p class="cta-disclaimer anim-fade-up" style="--delay:400ms">Sem proposta padrão. Sem contrato de fidelidade. Cada projeto começa do seu problema real.</p>
+
+          <div class="footer-links anim-fade-up" style="--delay:500ms">
+            <a href="https://www.linkedin.com/in/richardsaleslink/" target="_blank" rel="noopener noreferrer">LinkedIn →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="animations.js"></script>
+</body>
+</html>
